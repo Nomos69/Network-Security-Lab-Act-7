@@ -1,0 +1,4 @@
+Act 7 - Create a python program to performs the following functions.
+1. Crack the and display the password of the given zip file.
+2. Create sha256 and md5 hash from the given zip file and compare it to the given hash files automatically.
+3. Create a script the will attempt to login to a server via SSH. Configure your server to temporarily lockout failed logins after 3 attempts.
